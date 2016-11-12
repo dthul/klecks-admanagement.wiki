@@ -1,0 +1,7 @@
+- Preise werden merkwürdig dargestellt
+- Preise sollten in Euro angegeben werden können
+- /issues/<invalid_id> wirft Fehlermeldung
+- 404-Seite
+- Quick toggle für "bezahlt"
+- Alert-Boxen neu stylen
+- Advertisement-Preis-Feld min=0 setzen
