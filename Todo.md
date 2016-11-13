@@ -1,9 +1,7 @@
 - Preise sollten in Euro angegeben werden können
-- /issues/<invalid_id> wirft Fehlermeldung
+- /issues/invalid_id wirft Fehlermeldung
 - 404-Seite
 - Quick toggle für "bezahlt"
-- Proper Grid
 - Invoice Styling
 - Feld: Adformat Size (1 page, 1/2 page, ...)
-- Feld: Advertisement page (put on invoice)
 - Advertisement comment: make viewable, editable
