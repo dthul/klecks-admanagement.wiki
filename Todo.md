@@ -7,3 +7,4 @@
 - Advertisement-Preis-Feld min=0 setzen
 - Animations for all Modals
 - Proper Grid
+- Invoice Styling
