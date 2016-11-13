@@ -7,3 +7,6 @@
 - Advertisement-Preis-Feld min=0 setzen
 - Proper Grid
 - Invoice Styling
+- Feld: Adformat Size (1 page, 1/2 page, ...)
+- Feld: Advertisement page (put on invoice)
+- Advertisement comment: make viewable, editable
