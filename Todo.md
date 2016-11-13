@@ -4,4 +4,3 @@
 - Quick toggle für "bezahlt"
 - Invoice Styling
 - Feld: Adformat Size (1 page, 1/2 page, ...)
-- Advertisement comment: make viewable, editable
