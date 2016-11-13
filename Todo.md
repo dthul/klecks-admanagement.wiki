@@ -2,7 +2,6 @@
 - /issues/<invalid_id> wirft Fehlermeldung
 - 404-Seite
 - Quick toggle für "bezahlt"
-- Alert-Boxen neu stylen
 - Proper Grid
 - Invoice Styling
 - Feld: Adformat Size (1 page, 1/2 page, ...)
